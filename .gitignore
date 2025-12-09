@@ -1,0 +1,6 @@
+# Compiled output
+out/
+
+# IDE files
+*.iml
+.idea/
